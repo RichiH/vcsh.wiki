@@ -28,7 +28,7 @@ fnrep() {
     return $e
 }
 fnrepvc() {
-    fnrep git "vcsh $1"' $@' "${@[2,-1]}"
+    fnrep git "vcsh $1"' "$@"' "${@[2,-1]}"
 }
 
 ```
